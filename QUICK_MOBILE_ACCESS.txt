@@ -1,0 +1,49 @@
+========================================
+  QUICK MOBILE ACCESS GUIDE
+========================================
+
+YOUR MOBILE ACCESS URL:
+  http://172.20.10.5:3000
+
+STEPS TO ACCESS:
+1. Start server: npm run dev:network
+   (Or double-click: start-mobile.bat)
+
+2. On your phone (same WiFi):
+   - Open browser
+   - Go to: http://172.20.10.5:3000
+
+3. Update Firebase:
+   - Go to: https://console.firebase.google.com/
+   - Select your project
+   - Authentication → Settings → Authorized domains
+   - Add: 172.20.10.5
+   - Save
+
+DONE! Your app is now accessible on mobile! 📱
+
+========================================
+  USING NGROK (Access from anywhere)
+========================================
+
+1. Install ngrok:
+   - Download: https://ngrok.com/download
+   - Sign up for free account
+   - Configure authtoken
+
+2. Start ngrok:
+   ngrok http 3000
+
+3. Copy the ngrok URL (e.g., https://abc123.ngrok.io)
+
+4. Add to Firebase Authorized Domains
+
+5. Access on mobile from anywhere!
+
+========================================
+
+For detailed instructions, see: MOBILE_ACCESS.md
+
+
+
+

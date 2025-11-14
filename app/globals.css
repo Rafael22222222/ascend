@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --background: #ffffff;
+  --foreground: #0a0a0a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .gradient-primary {
+    background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+  }
+  
+  .gradient-text {
+    background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  /* Circle color gradients - vibrant complementary colors */
+  .circle-color-0 {
+    background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+  }
+  .circle-color-1 {
+    background: linear-gradient(135deg, #3B82F6 0%, #06B6D4 100%);
+  }
+  .circle-color-2 {
+    background: linear-gradient(135deg, #10B981 0%, #34D399 100%);
+  }
+  .circle-color-3 {
+    background: linear-gradient(135deg, #F59E0B 0%, #F97316 100%);
+  }
+  .circle-color-4 {
+    background: linear-gradient(135deg, #EC4899 0%, #F472B6 100%);
+  }
+  .circle-color-5 {
+    background: linear-gradient(135deg, #6366F1 0%, #8B5CF6 100%);
+  }
+  .circle-color-6 {
+    background: linear-gradient(135deg, #14B8A6 0%, #06B6D4 100%);
+  }
+  .circle-color-7 {
+    background: linear-gradient(135deg, #EF4444 0%, #F97316 100%);
+  }
+  .circle-color-8 {
+    background: linear-gradient(135deg, #A855F7 0%, #EC4899 100%);
+  }
+  .circle-color-9 {
+    background: linear-gradient(135deg, #06B6D4 0%, #3B82F6 100%);
+  }
+  
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .scrollbar-hide {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+  
+  /* Safe area for mobile devices (iPhone notch, etc.) */
+  .safe-area-inset-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  
+  /* Loading spinner animation */
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  
+  .animate-spin {
+    animation: spin 1s linear infinite;
+  }
+}
+
